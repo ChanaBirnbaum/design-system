@@ -5,6 +5,7 @@
  *
  * Exported as validate() so the CLI can run it on a working copy before saving.
  */
+import { pathToFileURL } from 'node:url';
 import { listSourceFiles, readSource, isToken, isThemed, sourceDir, LAYERS } from '../build/source.mjs';
 
 const NAME = /^[a-z0-9]+(-[a-z0-9]+)*$/;
@@ -132,7 +133,7 @@ export async function validate({ dir = sourceDir } = {}) {
   return { errors, count: all.length, files: files.length };
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const { errors, count, files } = await validate();
   if (errors.length) {
     console.error(`✖ ${errors.length} problem(s) in tokens/:\n  - ${errors.join('\n  - ')}`);

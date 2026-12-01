@@ -9,7 +9,9 @@ import { gzipSync } from 'node:zlib';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // npm workspaces hoist dev tools to the repo root; fall back to the package's own node_modules.
-const tsc = [path.join(root, 'node_modules/.bin/tsc'), path.join(root, '../../node_modules/.bin/tsc')].find((f) => existsSync(f));
+// Runs TypeScript's JS entry through node: the .bin/tsc shim is a shell script that Windows can't exec directly.
+const tscJs = [path.join(root, 'node_modules/typescript/bin/tsc'), path.join(root, '../../node_modules/typescript/bin/tsc')].find((f) => existsSync(f));
+const tsc = (args, opts) => execFileSync(process.execPath, [tscJs, ...args], opts);
 const dist = (f) => path.join(root, 'dist', f);
 const read = (f) => readFile(dist(f), 'utf8');
 const require = createRequire(import.meta.url);
@@ -122,7 +124,7 @@ describe('JS output', () => {
   });
 
   it('type declarations compile and reject unknown token names', () => {
-    execFileSync(tsc, ['-p', 'test/tsconfig.json'], { cwd: root, stdio: 'pipe' });
+    tsc(['-p', 'test/tsconfig.json'], { cwd: root, stdio: 'pipe' });
   });
 
   it('type declarations also resolve for legacy "moduleResolution": "Node" consumers (typesVersions)', async () => {
@@ -130,11 +132,12 @@ describe('JS output', () => {
     const { tmpdir } = await import('node:os');
     const dir = await mkdtemp(path.join(tmpdir(), 'ips-node10-'));
     await mkdir(path.join(dir, 'node_modules/@ips'), { recursive: true });
-    await symlink(root, path.join(dir, 'node_modules/@ips/design-tokens'));
+    // 'junction' needs no admin rights on Windows; the type is ignored elsewhere.
+    await symlink(root, path.join(dir, 'node_modules/@ips/design-tokens'), 'junction');
     await copyFile(path.join(root, 'test/consumer.ts'), path.join(dir, 'consumer.ts'));
     await write(path.join(dir, 'tsconfig.json'), JSON.stringify({ compilerOptions: { target: 'ES2020', module: 'ESNext', moduleResolution: 'Node', ignoreDeprecations: '6.0', strict: true, noEmit: true, skipLibCheck: true }, files: ['consumer.ts'] }));
     try {
-      execFileSync(tsc, ['-p', dir], { cwd: dir, stdio: 'pipe' });
+      tsc(['-p', dir], { cwd: dir, stdio: 'pipe' });
     } finally {
       await remove(dir, { recursive: true, force: true });
     }
