@@ -1,0 +1,27 @@
+{
+  "name": "@ips/eslint-plugin",
+  "version": "1.0.0",
+  "description": "ESLint rules that enforce @ips/design-tokens usage.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "lint": "node -e \"import('./src/index.js')\""
+  },
+  "dependencies": {
+    "@ips/design-tokens": "^1.0.0"
+  },
+  "peerDependencies": {
+    "eslint": ">=9.0.0"
+  },
+  "devDependencies": {
+    "eslint": "10.14.0",
+    "vitest": "4.1.12"
+  }
+}

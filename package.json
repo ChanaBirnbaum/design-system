@@ -1,0 +1,28 @@
+{
+  "name": "ips-design-system",
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0",
+    "npm": ">=10"
+  },
+  "workspaces": [
+    "packages/*",
+    "examples/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=packages --if-present",
+    "test": "npm test --workspace=packages --if-present",
+    "lint": "npm run lint --workspace=packages --if-present",
+    "tokens": "npm run tokens --workspace=@ips/design-tokens --",
+    "tokens:watch": "npm run tokens:watch --workspace=@ips/design-tokens",
+    "quality": "npm run quality --workspace=@ips/design-tokens",
+    "diff": "npm run diff --workspace=@ips/design-tokens --",
+    "changeset": "changeset",
+    "version-packages": "changeset version && npm install --package-lock-only",
+    "release": "npm run build && changeset publish",
+    "list-packages": "node scripts/list-packages.mjs"
+  },
+  "devDependencies": {
+    "@changesets/cli": "3.0.3"
+  }
+}

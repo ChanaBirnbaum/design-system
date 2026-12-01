@@ -1,0 +1,30 @@
+{
+  "name": "@ips/stylelint-config",
+  "version": "1.0.0",
+  "description": "Stylelint config that enforces @ips/design-tokens in CSS/SCSS.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "lint": "node -e \"import('./index.js')\""
+  },
+  "dependencies": {
+    "@ips/design-tokens": "^1.0.0",
+    "stylelint-declaration-strict-value": "1.13.0",
+    "stylelint-value-no-unknown-custom-properties": "6.1.1"
+  },
+  "peerDependencies": {
+    "stylelint": ">=17.0.0"
+  },
+  "devDependencies": {
+    "postcss-scss": "4.0.9",
+    "stylelint": "17.16.0",
+    "vitest": "4.1.12"
+  }
+}

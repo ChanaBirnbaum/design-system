@@ -1,0 +1,27 @@
+{
+  "table": {
+    "$description": "Figma page \"Table\": header row, body rows (plain / striped), cell hover and focus.",
+    "row-height": { "$type": "dimension", "$value": "56px" },
+    "cell-padding-x": { "$type": "dimension", "$value": "{spacing.4}" },
+    "cell-padding-y": { "$type": "dimension", "$value": "{spacing.4}" },
+    "border-width": { "$type": "dimension", "$value": "1px" },
+    "focus-width": { "$type": "dimension", "$value": "2px" },
+    "font-size": { "$type": "dimension", "$value": "{font-size.base}" },
+    "header-font-weight": { "$type": "fontWeight", "$value": "{font-weight.medium}" },
+    "header-line-height": { "$type": "number", "$value": "{line-height.tight}" },
+    "body-font-weight": { "$type": "fontWeight", "$value": "{font-weight.regular}" },
+    "body-line-height": { "$type": "number", "$value": "{line-height.snug}" },
+    "color": {
+      "$type": "color",
+      "header-bg": { "$value": "{palette.secondary.25}", "$description": "Figma: #f6f9fc (unbound) ≈ secondary/25." },
+      "row-striped-bg": { "$value": "{palette.secondary.25}" },
+      "row-hover-bg": {
+        "$value": { "light": "{palette.secondary.60}", "dark": "{palette.secondary.75}" },
+        "$description": "Figma: #e6f4ff = secondary/60; darker tint in dark mode."
+      },
+      "border": { "$value": "{palette.neutral.gray-2}" },
+      "focus": { "$value": "{palette.primary.light}" },
+      "text": { "$value": "{color.text.icon-primary}" }
+    }
+  }
+}

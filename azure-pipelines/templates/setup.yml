@@ -1,0 +1,37 @@
+# Shared setup: Node 24 LTS, npm, Azure Artifacts auth, cached install.
+parameters:
+  - name: nodeVersion
+    type: string
+    default: '24.x'
+
+steps:
+  - checkout: self
+    fetchDepth: 0            # changesets + diff need history
+    persistCredentials: true # lets later steps push with the Build Service identity
+
+  # Closed network without internet on the agent: remove UseNode@1 and pre-install Node 24 on the agent.
+  - task: UseNode@1
+    inputs:
+      version: ${{ parameters.nodeVersion }}
+
+  # The repo's .npmrc has no registry (machines already point at the organisation npm). CI adds it
+  # from the pipeline variable NPM_REGISTRY (Pipelines -> Edit -> Variables; the value of
+  # `npm config get registry`), so npmAuthenticate knows which feed to write a short-lived token for.
+  # npm itself writes the line, so it works on Linux and Windows agents alike. Fails if the variable is not set.
+  - script: npm config set registry $(NPM_REGISTRY) --location=project
+    displayName: Point npm at the organisation feed
+
+  - task: npmAuthenticate@0
+    inputs:
+      workingFile: .npmrc
+
+  - task: Cache@2
+    displayName: Cache npm
+    inputs:
+      key: 'npm | "$(Agent.OS)" | package-lock.json'
+      restoreKeys: |
+        npm | "$(Agent.OS)"
+      path: $(Pipeline.Workspace)/.npm
+
+  - script: npm ci --cache $(Pipeline.Workspace)/.npm --no-audit --no-fund
+    displayName: npm ci

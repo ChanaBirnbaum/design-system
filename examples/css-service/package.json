@@ -1,0 +1,21 @@
+{
+  "name": "@ips/example-css-service",
+  "private": true,
+  "type": "module",
+  "description": "A service UI in plain HTML + CSS using only the --ips-* variables of @ips/design-tokens.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint:css": "stylelint \"src/**/*.css\""
+  },
+  "dependencies": {
+    "@fontsource/rubik": "5.3.0",
+    "@ips/design-tokens": "^1.0.0"
+  },
+  "devDependencies": {
+    "vite": "8.3.8",
+    "@ips/stylelint-config": "^1.0.0",
+    "stylelint": "17.16.0"
+  }
+}

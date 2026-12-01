@@ -1,0 +1,17 @@
+{
+  "switch": {
+    "$description": "Figma page \"Toggle\".",
+    "width": { "$type": "dimension", "$value": "48px" },
+    "height": { "$type": "dimension", "$value": "24px" },
+    "padding": { "$type": "dimension", "$value": "2px" },
+    "thumb": { "$type": "dimension", "$value": "20px" },
+    "radius": { "$type": "dimension", "$value": "100px" },
+    "disabled-opacity": { "$type": "number", "$value": 0.5, "$description": "Not in Figma; kept from ui-library." },
+    "color": {
+      "$type": "color",
+      "track": { "$value": "{palette.neutral.gray-2}" },
+      "track-checked": { "$value": "{palette.primary.light}" },
+      "thumb": { "$value": "{palette.static.white}" }
+    }
+  }
+}

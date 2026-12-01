@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="he" dir="rtl" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>שירות לדוגמה — Tailwind + IPS tokens</title>
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <!-- Every colour, size and font below is an IPS token: bg-surface-background = color.surface.background … -->
+  <body class="min-h-screen bg-surface-background font-sans text-text-icon-primary text-body">
+    <header class="flex items-center justify-between h-16 px-6 bg-surface-surface border-b border-border-default">
+      <h1 class="text-h3">שירות לדוגמה · Tailwind</h1>
+      <button id="theme" class="btn-secondary">מצב כהה</button>
+    </header>
+
+    <main class="max-w-4xl mx-auto p-6 grid gap-6">
+      <section class="bg-surface-surface rounded-card p-6 shadow-overlay">
+        <h2 class="text-h4 mb-1">בקשה חדשה</h2>
+        <p class="text-text-secondary mb-6">כל הערכים בדף מגיעים מ-@ips/design-tokens.</p>
+
+        <form class="grid gap-4 md:grid-cols-2">
+          <label class="grid gap-2">
+            <span class="text-label">שם מלא</span>
+            <input class="field" placeholder="הקלד שם" value="כהן ישראל" />
+          </label>
+          <label class="grid gap-2">
+            <span class="text-label">תעודת זהות</span>
+            <input class="field" inputmode="numeric" value="305632689" />
+          </label>
+          <label class="grid gap-2 md:col-span-2">
+            <span class="text-label">הערות</span>
+            <input class="field" placeholder="אופציונלי" />
+            <span class="text-caption text-text-secondary">עד 200 תווים</span>
+          </label>
+          <div class="flex gap-3 md:col-span-2">
+            <button type="button" class="btn-primary">שליחה</button>
+            <button type="button" class="btn-secondary">שמירת טיוטה</button>
+            <button type="button" class="btn-primary" disabled>מושבת</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="bg-surface-surface rounded-card p-6">
+        <h2 class="text-h4 mb-4">סטטוס בקשות</h2>
+        <div class="flex flex-wrap gap-2 mb-6">
+          <!-- palette.status.* : -->
+          <span class="rounded-chip px-3 py-1 text-caption bg-palette-status-active-subtle text-palette-status-active-base">פעיל</span>
+          <span class="rounded-chip px-3 py-1 text-caption bg-palette-status-pending-subtle text-palette-status-pending-base">ממתין</span>
+          <span class="rounded-chip px-3 py-1 text-caption bg-palette-status-draft-subtle text-palette-status-draft-base">טיוטה</span>
+          <span class="rounded-chip px-3 py-1 text-caption bg-palette-status-new-subtle text-palette-status-new-base">חדש</span>
+        </div>
+        <div class="grid gap-3">
+          <!-- color.feedback.* : -->
+          <p class="rounded-base border border-feedback-success-border bg-feedback-success-subtle text-feedback-text-icon-success px-4 py-3">הבקשה נשלחה בהצלחה.</p>
+          <p class="rounded-base border border-feedback-error-border bg-feedback-error-subtle text-feedback-text-icon-error px-4 py-3">חסר מספר טלפון.</p>
+        </div>
+      </section>
+
+      <section class="bg-surface-surface rounded-card p-6">
+        <h2 class="text-h4 mb-4">גרף (chart.*)</h2>
+        <div class="flex items-end gap-3 h-32">
+          <div class="w-10 h-[40%] rounded-sm bg-chart-categorical-cat-1"></div>
+          <div class="w-10 h-[70%] rounded-sm bg-chart-categorical-cat-2"></div>
+          <div class="w-10 h-[55%] rounded-sm bg-chart-categorical-cat-3"></div>
+          <div class="w-10 h-[90%] rounded-sm bg-chart-categorical-cat-4"></div>
+          <div class="w-10 h-[30%] rounded-sm bg-chart-categorical-cat-5"></div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

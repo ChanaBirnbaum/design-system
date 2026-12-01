@@ -1,0 +1,24 @@
+{
+  "chart": {
+    "$type": "color",
+    "mono": {
+      "1": { "$value": { "light": "#e0edfb", "dark": "#0a1f33" } },
+      "2": { "$value": { "light": "#a9cef4", "dark": "#13395c" } },
+      "3": { "$value": { "light": "#6ba6e8", "dark": "#1e5285" } },
+      "4": { "$value": "#2b7fff" },
+      "5": { "$value": { "light": "#1a5dc4", "dark": "#5ba0ff" } },
+      "6": { "$value": { "light": "#0e3e8a", "dark": "#8fbeff" } },
+      "7": { "$value": { "light": "#00033d", "dark": "#c2dbff" } }
+    },
+    "categorical": {
+      "cat-1": { "$value": { "light": "#2b7fff", "dark": "#5ba0ff" } },
+      "cat-2": { "$value": { "light": "#16a98c", "dark": "#3dd6b5" } },
+      "cat-3": { "$value": { "light": "#f59e0b", "dark": "#fbbf24" } },
+      "cat-4": { "$value": { "light": "#e0518d", "dark": "#f584b4" } },
+      "cat-5": { "$value": { "light": "#8b5cf6", "dark": "#b794f6" } },
+      "cat-6": { "$value": { "light": "#0ba5c7", "dark": "#3dd0ec" } },
+      "cat-7": { "$value": { "light": "#e0603b", "dark": "#f58e6e" } },
+      "cat-8": { "$value": { "light": "#6b7a99", "dark": "#9aabc4" } }
+    }
+  }
+}

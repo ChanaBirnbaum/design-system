@@ -1,0 +1,47 @@
+{
+  "field": {
+    "$description": "Figma page \"Field\" › text-field (base): enable, hover, focus, active, disable, error. Also used by Select, Autocomplete and date pickers.",
+    "height": { "$type": "dimension", "$value": "48px" },
+    "width": { "$type": "dimension", "$value": "288px" },
+    "padding-y": { "$type": "dimension", "$value": "{spacing.3}" },
+    "padding-x": { "$type": "dimension", "$value": "{spacing.4}" },
+    "gap": { "$type": "dimension", "$value": "{spacing.2}" },
+    "border-width": { "$type": "dimension", "$value": "1px" },
+    "focus-ring-width": { "$type": "dimension", "$value": "4px" },
+    "font-size": { "$type": "dimension", "$value": "{font-size.md}" },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.base}",
+      "$description": "Figma fields use 8px (radius-base), not radius-input (6px)."
+    },
+    "line-height": { "$type": "number", "$value": "{line-height.normal}" },
+    "font-weight": { "$type": "fontWeight", "$value": "{font-weight.regular}" },
+    "color": {
+      "$type": "color",
+      "bg": { "$value": "{color.surface.surface}" },
+      "text": { "$value": "{color.text.icon-primary}" },
+      "border": { "$value": "{palette.grey.300}" },
+      "border-hover": { "$value": "{palette.primary.light}", "$description": "Figma: #0068f5 (unbound) ≈ primary/light." },
+      "border-focus": { "$value": "{palette.primary.light}" },
+      "focus-ring": {
+        "$value": { "light": "{palette.secondary.60}", "dark": "{palette.secondary.75}" },
+        "$description": "Inner 4px ring. Figma: #ebf3ff (unbound) ≈ secondary/60; darker tint in dark mode."
+      },
+      "border-error": {
+        "$value": "{color.feedback.text-icon-error}",
+        "$description": "Figma: #c93435 (unbound) ≈ feedback red."
+      },
+      "bg-disabled": { "$value": "{palette.grey.50}", "$description": "Figma: #f9f9f9 (unbound)." },
+      "border-disabled": {
+        "$value": { "light": "{palette.neutral.gray-2}", "dark": "{palette.grey.200}" },
+        "$description": "Figma: #bbbbcb (unbound). Dark: grey.200 so a disabled field does not glow."
+      },
+      "text-disabled": { "$value": "{palette.grey.400}", "$description": "Figma: #a1a1b4 (unbound)." }
+    },
+    "helper": {
+      "color": { "$type": "color", "$value": "{color.text.icon-primary}" },
+      "font-size": { "$type": "dimension", "$value": "{font-size.base}" },
+      "line-height": { "$type": "number", "$value": "{line-height.snug}" }
+    }
+  }
+}

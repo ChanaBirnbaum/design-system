@@ -1,0 +1,31 @@
+{
+  "icon-button": {
+    "$description": "Figma page \"Icon\" › Icon button: Ghost / Outline × default, hover, pressed, focus, disabled, selected.",
+    "radius": { "$type": "dimension", "$value": "{radius.base}" },
+    "icon-size": { "$type": "dimension", "$value": "24px" },
+    "border-width": { "$type": "dimension", "$value": "1px" },
+    "focus-ring-width": { "$type": "dimension", "$value": "2px" },
+    "size": {
+      "$type": "dimension",
+      "medium": { "$value": "40px" },
+      "small": { "$value": "32px" }
+    },
+    "ghost": {
+      "$type": "color",
+      "bg-hover": { "$value": "{color.brand.tint-50}" },
+      "bg-pressed": { "$value": "{color.brand.tint-75}" },
+      "bg-selected": { "$value": "{color.brand.tint-100}" },
+      "focus-ring": { "$value": "{color.border.brand-default}" },
+      "icon": { "$value": "{color.text.icon-primary}" },
+      "icon-disabled": { "$value": "{color.text.icon-disabled}" }
+    },
+    "outline": {
+      "$type": "color",
+      "bg": { "$value": "{color.surface.surface}" },
+      "border": { "$value": "{color.border.default}" },
+      "border-hover": { "$value": "{color.border.hover}" },
+      "border-selected": { "$value": "{color.brand.primary}" },
+      "border-disabled": { "$value": "{color.border.disabled}" }
+    }
+  }
+}

@@ -1,0 +1,115 @@
+/*
+ * Plain CSS + IPS design tokens. Rule of thumb: no hex, no px for colours, spacing, radii or fonts —
+ * always var(--ips-…). Light/dark is free: the variables change under <html data-theme="dark">.
+ * (1px borders and layout sizes like max-width are fine.)
+ */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--ips-color-surface-background);
+  color: var(--ips-color-text-icon-primary);
+  font: var(--ips-typography-body);
+}
+
+/* ---- layout ---- */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 4rem;
+  padding-inline: var(--ips-spacing-6);
+  background: var(--ips-color-surface-surface);
+  border-bottom: 1px solid var(--ips-color-border-default);
+}
+.topbar__title { margin: 0; font: var(--ips-typography-h3); }
+
+.page {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: var(--ips-spacing-6);
+  display: grid;
+  gap: var(--ips-spacing-6);
+}
+
+.card {
+  background: var(--ips-color-surface-surface);
+  border-radius: var(--ips-radius-card);
+  padding: var(--ips-spacing-6);
+}
+.card--raised { box-shadow: var(--ips-elevation-overlay); }
+.card__title { margin: 0 0 var(--ips-spacing-1); font: var(--ips-typography-h4); }
+.card__subtitle { margin: 0 0 var(--ips-spacing-6); color: var(--ips-color-text-secondary); }
+
+/* ---- form ---- */
+.form { display: grid; gap: var(--ips-spacing-4); grid-template-columns: 1fr 1fr; }
+.form__item { display: grid; gap: var(--ips-spacing-2); }
+.form__item--wide, .form__actions { grid-column: 1 / -1; }
+.form__label { font: var(--ips-typography-label); }
+.form__help { font: var(--ips-typography-caption); color: var(--ips-color-text-secondary); }
+.form__actions { display: flex; gap: var(--ips-spacing-3); }
+
+/* field.* — the same tokens ui-library's IpsTextField uses */
+.field {
+  width: 100%;
+  height: var(--ips-field-height);
+  padding-inline: var(--ips-field-padding-x);
+  border: var(--ips-field-border-width) solid var(--ips-field-color-border);
+  border-radius: var(--ips-field-radius);
+  background: var(--ips-field-color-bg);
+  color: var(--ips-field-color-text);
+  font: var(--ips-typography-body-lg);
+}
+.field:hover { border-color: var(--ips-field-color-border-hover); }
+.field:focus {
+  outline: none;
+  border-color: var(--ips-field-color-border-focus);
+  /* stylelint-disable-next-line scale-unlimited/declaration-strict-value -- inner ring built from field.* tokens */
+  box-shadow: inset 0 0 0 calc(var(--ips-field-border-width) + var(--ips-field-focus-ring-width)) var(--ips-field-color-focus-ring);
+}
+
+/* button.* — the same tokens ui-library's IpsButton uses */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ips-button-gap);
+  height: var(--ips-button-medium-height);
+  padding-inline: var(--ips-button-medium-padding-x);
+  border: var(--ips-button-border-width) solid transparent;
+  border-radius: var(--ips-button-radius);
+  font: var(--ips-typography-button);
+  cursor: pointer;
+}
+.btn--primary { background: var(--ips-button-primary-bg); color: var(--ips-button-primary-color); }
+.btn--primary:hover { background: var(--ips-button-primary-bg-hover); }
+.btn--primary:active { background: var(--ips-button-primary-bg-pressed); }
+.btn--primary:disabled { background: var(--ips-button-primary-bg-disabled); cursor: not-allowed; }
+.btn--secondary { background: transparent; border-color: var(--ips-button-secondary-border); color: var(--ips-button-secondary-color); }
+.btn--secondary:hover { border-color: var(--ips-button-secondary-border-hover); color: var(--ips-button-secondary-color-hover); }
+
+/* ---- status ---- */
+.badges { display: flex; flex-wrap: wrap; gap: var(--ips-spacing-2); margin-bottom: var(--ips-spacing-6); }
+.badge {
+  padding: var(--ips-spacing-1) var(--ips-spacing-3);
+  border-radius: var(--ips-radius-chip);
+  font: var(--ips-typography-caption);
+}
+.badge--active { background: var(--ips-palette-status-active-subtle); color: var(--ips-palette-status-active-base); }
+.badge--pending { background: var(--ips-palette-status-pending-subtle); color: var(--ips-palette-status-pending-base); }
+.badge--draft { background: var(--ips-palette-status-draft-subtle); color: var(--ips-palette-status-draft-base); }
+.badge--new { background: var(--ips-palette-status-new-subtle); color: var(--ips-palette-status-new-base); }
+
+.alert { margin: 0 0 var(--ips-spacing-3); padding: var(--ips-spacing-3) var(--ips-spacing-4); border: 1px solid; border-radius: var(--ips-radius-base); }
+.alert--success { background: var(--ips-color-feedback-success-subtle); border-color: var(--ips-color-feedback-success-border); color: var(--ips-color-feedback-text-icon-success); }
+.alert--error { background: var(--ips-color-feedback-error-subtle); border-color: var(--ips-color-feedback-error-border); color: var(--ips-color-feedback-text-icon-error); }
+
+/* ---- chart ---- */
+.chart { display: flex; align-items: flex-end; gap: var(--ips-spacing-3); height: 8rem; }
+.chart__bar { width: 2.5rem; border-radius: var(--ips-radius-sm); }
+.chart__bar:nth-child(1) { height: 40%; background: var(--ips-chart-categorical-cat-1); }
+.chart__bar:nth-child(2) { height: 70%; background: var(--ips-chart-categorical-cat-2); }
+.chart__bar:nth-child(3) { height: 55%; background: var(--ips-chart-categorical-cat-3); }
+.chart__bar:nth-child(4) { height: 90%; background: var(--ips-chart-categorical-cat-4); }
+.chart__bar:nth-child(5) { height: 30%; background: var(--ips-chart-categorical-cat-5); }

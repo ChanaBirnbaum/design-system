@@ -1,0 +1,15 @@
+{
+  "checkbox": {
+    "$description": "Figma page \"Checkbox\".",
+    "size": { "$type": "dimension", "$value": "24px" },
+    "radius": { "$type": "dimension", "$value": "{radius.sm}" },
+    "border-width": { "$type": "dimension", "$value": "1px" },
+    "color": {
+      "$type": "color",
+      "border": { "$value": "{palette.primary.light}" },
+      "checked-bg": { "$value": "{palette.primary.light}" },
+      "check": { "$value": "{palette.static.white}" },
+      "disabled": { "$value": "{palette.grey.300}" }
+    }
+  }
+}

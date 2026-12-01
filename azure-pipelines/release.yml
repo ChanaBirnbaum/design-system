@@ -1,0 +1,58 @@
+# On every merge to main:
+#   pending changesets  -> create/update the "Version Packages" PR (changeset version)
+#   no pending changesets (i.e. that PR was just merged) -> publish to Azure Artifacts + git tags
+trigger:
+  branches:
+    include:
+      - main
+
+pr: none
+
+# Azure DevOps Server / closed network: replace with your self-hosted pool (pool: { name: Default }).
+pool:
+  vmImage: ubuntu-24.04
+
+steps:
+  - template: templates/setup.yml
+
+  - script: npm run build && npm test
+    displayName: Build + test
+
+  - script: |
+      set -euo pipefail
+      git config user.email "design-system-bot@ips.local"
+      git config user.name "IPS Design System Bot"
+      PENDING=$(find .changeset -name '*.md' ! -name 'README.md' | wc -l)
+      echo "Pending changesets: $PENDING"
+      echo "##vso[task.setvariable variable=PENDING]$PENDING"
+      if [ "$PENDING" -gt 0 ]; then
+        git checkout -B release/version-packages
+        npm run version-packages
+        git add -A
+        git commit -m "chore(release): version packages"
+        git push --force origin release/version-packages
+        {
+          echo "This PR was opened by the release pipeline. Merging it publishes:"
+          echo
+          git diff --name-only origin/main -- '**/CHANGELOG.md' | while read -r f; do
+            echo "#### $(dirname "$f")"; sed -n '3,40p' "$f"; done
+        } > "$(Build.ArtifactStagingDirectory)/release-notes.md"
+      fi
+    displayName: Version packages (if changesets pending)
+
+  - script: |
+      node scripts/azdo.mjs upsert-pr --source release/version-packages --target main \
+        --title "chore(release): version packages" \
+        --body-file "$(Build.ArtifactStagingDirectory)/release-notes.md"
+    displayName: Open or update "Version Packages" PR
+    condition: and(succeeded(), gt(variables.PENDING, 0))
+    env:
+      SYSTEM_ACCESSTOKEN: $(System.AccessToken)
+
+  - script: |
+      set -euo pipefail
+      # Publishes every workspace package whose version is not yet in the feed, then tags.
+      npx changeset publish
+      git push origin --tags
+    displayName: Publish to Azure Artifacts
+    condition: and(succeeded(), eq(variables.PENDING, 0))

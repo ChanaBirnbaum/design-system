@@ -1,0 +1,90 @@
+{
+  "font-size": {
+    "$type": "dimension",
+    "xs": { "$value": "11px" },
+    "sm": { "$value": "12px" },
+    "base": { "$value": "14px" },
+    "md": { "$value": "16px" },
+    "lg": { "$value": "18px" },
+    "xl": { "$value": "20px" },
+    "2xl": { "$value": "24px" },
+    "3xl": { "$value": "28px" },
+    "4xl": { "$value": "32px" },
+    "5xl": { "$value": "40px" },
+    "6xl": { "$value": "48px" },
+    "7xl": { "$value": "60px" }
+  },
+  "line-height": {
+    "$type": "number",
+    "tight": { "$value": 1 },
+    "snug": { "$value": 1.25 },
+    "normal": { "$value": 1.5 },
+    "relaxed": { "$value": 1.63 },
+    "loose": { "$value": 2 }
+  },
+  "letter-spacing": {
+    "$type": "dimension",
+    "tighter": { "$value": "-0.5px" },
+    "tight": { "$value": "-0.2px" },
+    "normal": { "$value": "0px" },
+    "wide": { "$value": "0.4px" },
+    "wider": { "$value": "1.5px" }
+  },
+  "font-weight": {
+    "$type": "fontWeight",
+    "light": { "$value": 300 },
+    "regular": { "$value": 400 },
+    "medium": { "$value": 500 },
+    "semibold": { "$value": 600 },
+    "bold": { "$value": 700 }
+  },
+  "font-family": {
+    "$type": "fontFamily",
+    "base": {
+      "$value": ["Rubik", "Heebo", "Inter", "sans-serif"],
+      "$description": "Rubik (Figma text styles), then Heebo/Inter for hosts that have not loaded it (ui-library decision). Apps load the font files."
+    }
+  },
+  "typography": {
+    "$type": "typography",
+    "display": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": "{font-weight.bold}", "fontSize": "{font-size.6xl}", "lineHeight": "{line-height.snug}", "letterSpacing": "{letter-spacing.normal}" }
+    },
+    "h1": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": "{font-weight.bold}", "fontSize": "{font-size.4xl}", "lineHeight": "{line-height.snug}", "letterSpacing": "{letter-spacing.normal}" }
+    },
+    "h2": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": "{font-weight.bold}", "fontSize": "{font-size.2xl}", "lineHeight": "{line-height.snug}", "letterSpacing": "{letter-spacing.normal}" }
+    },
+    "h3": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": "{font-weight.semibold}", "fontSize": "{font-size.xl}", "lineHeight": "{line-height.snug}", "letterSpacing": "{letter-spacing.normal}" }
+    },
+    "h4": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": "{font-weight.semibold}", "fontSize": "{font-size.lg}", "lineHeight": "{line-height.normal}", "letterSpacing": "{letter-spacing.normal}" }
+    },
+    "subtitle1": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": "{font-weight.medium}", "fontSize": "{font-size.md}", "lineHeight": "{line-height.normal}", "letterSpacing": "{letter-spacing.normal}" }
+    },
+    "subtitle2": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": "{font-weight.medium}", "fontSize": "{font-size.base}", "lineHeight": "{line-height.normal}", "letterSpacing": "{letter-spacing.normal}" }
+    },
+    "body-lg": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": "{font-weight.regular}", "fontSize": "{font-size.md}", "lineHeight": "{line-height.normal}", "letterSpacing": "{letter-spacing.normal}" }
+    },
+    "body": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": "{font-weight.regular}", "fontSize": "{font-size.base}", "lineHeight": "{line-height.normal}", "letterSpacing": "{letter-spacing.normal}" }
+    },
+    "label": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": "{font-weight.medium}", "fontSize": "{font-size.base}", "lineHeight": "{line-height.normal}", "letterSpacing": "{letter-spacing.normal}" }
+    },
+    "button": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": "{font-weight.semibold}", "fontSize": "{font-size.md}", "lineHeight": "{line-height.normal}", "letterSpacing": "{letter-spacing.wide}" }
+    },
+    "caption": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": "{font-weight.regular}", "fontSize": "{font-size.sm}", "lineHeight": "{line-height.snug}", "letterSpacing": "{letter-spacing.wide}" }
+    },
+    "overline": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": "{font-weight.medium}", "fontSize": "{font-size.sm}", "lineHeight": "{line-height.snug}", "letterSpacing": "{letter-spacing.wider}" }
+    }
+  }
+}

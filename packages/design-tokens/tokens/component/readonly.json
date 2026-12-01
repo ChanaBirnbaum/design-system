@@ -1,0 +1,14 @@
+{
+  "readonly": {
+    "$description": "Figma page \"ReadOnly\": label above value.",
+    "gap": { "$type": "dimension", "$value": "2px" },
+    "label-font-size": { "$type": "dimension", "$value": "{font-size.base}" },
+    "value-font-size": { "$type": "dimension", "$value": "{font-size.md}" },
+    "line-height": { "$type": "number", "$value": "{line-height.snug}" },
+    "color": {
+      "$type": "color",
+      "label": { "$value": "{palette.neutral.gray-1}" },
+      "value": { "$value": "{color.text.icon-primary}" }
+    }
+  }
+}

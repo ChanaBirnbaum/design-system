@@ -1,0 +1,82 @@
+{
+  "theme": {
+    "$type": "color",
+    "$description": "The MUI palette (createIpsTheme / ipsMuiThemeOptions). Started from the Figma \"theme\" collection; changes since then are explained on each token.",
+    "divider": {
+      "$value": { "light": "{palette.grey.200}", "dark": "{palette.grey.100}" },
+      "$description": "Dark: grey.100, which is #2d3748 in dark mode (Figma pointed at grey.700, which is light in dark mode)."
+    },
+    "primary": {
+      "main": {
+        "$value": "{palette.primary.light}",
+        "$description": "#006aff: the colour of every primary button, checkbox, toggle, tab and step in the Figma components (the Figma theme collection said primary/dark)."
+      },
+      "light": { "$value": "{palette.primary.light}" },
+      "dark": { "$value": "{palette.primary.dark}" },
+      "contrast-text": {
+        "$value": "{palette.static.white}",
+        "$description": "Always white: palette.neutral.white turns dark in dark mode."
+      }
+    },
+    "secondary": {
+      "main": { "$value": "{palette.primary.light}" },
+      "light": { "$value": "{palette.secondary.100}" },
+      "dark": { "$value": "{palette.primary.dark}" },
+      "contrast-text": { "$value": "{palette.static.white}" }
+    },
+    "error": {
+      "main": { "$value": "{palette.feedback.red-base}" }
+    },
+    "warning": {
+      "main": { "$value": "{palette.feedback.amber-base}" }
+    },
+    "success": {
+      "main": { "$value": "{palette.feedback.green-base}" }
+    },
+    "info": {
+      "main": { "$value": "{palette.feedback.blue-base}" }
+    },
+    "text": {
+      "$description": "Dark values match the dark theme ui-library already shipped (the Figma dark mode pointed at greys that are light in dark mode).",
+      "primary": { "$value": { "light": "{palette.primary.dark}", "dark": "{palette.grey.800}" } },
+      "secondary": { "$value": { "light": "{palette.grey.600}", "dark": "{palette.grey.500}" } },
+      "disabled": { "$value": { "light": "{palette.grey.400}", "dark": "{palette.grey.300}" } }
+    },
+    "background": {
+      "default": { "$value": "{palette.neutral.blue-gray-50}" },
+      "paper": { "$value": "{palette.neutral.white}" }
+    },
+    "grey": {
+      "50": { "$value": "{palette.grey.50}" },
+      "100": { "$value": "{palette.grey.100}" },
+      "200": { "$value": "{palette.grey.200}" },
+      "300": { "$value": "{palette.grey.300}" },
+      "400": { "$value": "{palette.grey.400}" },
+      "500": { "$value": "{palette.grey.500}" },
+      "600": { "$value": "{palette.grey.600}" },
+      "700": { "$value": "{palette.grey.700}" },
+      "800": { "$value": "{palette.grey.800}" },
+      "900": { "$value": "{palette.grey.900}" }
+    },
+    "action": {
+      "$description": "Overlays on palette.primary.dark (#00033d light, #4d9cff dark). Opacities follow ui-library THEME_NOTES §1: hover 0.08, selected = focus = 0.12, disabled = text.disabled.",
+      "hover": {
+        "$value": "{palette.primary.dark}",
+        "$extensions": { "studio.tokens": { "modify": { "type": "alpha", "value": 0.08, "space": "srgb", "format": "hex" } } }
+      },
+      "selected": {
+        "$value": "{palette.primary.dark}",
+        "$extensions": { "studio.tokens": { "modify": { "type": "alpha", "value": 0.12, "space": "srgb", "format": "hex" } } }
+      },
+      "focus": {
+        "$value": "{palette.primary.dark}",
+        "$extensions": { "studio.tokens": { "modify": { "type": "alpha", "value": 0.12, "space": "srgb", "format": "hex" } } }
+      },
+      "disabled": { "$value": "{theme.text.disabled}" },
+      "disabled-background": {
+        "$value": "{palette.primary.dark}",
+        "$extensions": { "studio.tokens": { "modify": { "type": "alpha", "value": 0.12, "space": "srgb", "format": "hex" } } }
+      }
+    }
+  }
+}

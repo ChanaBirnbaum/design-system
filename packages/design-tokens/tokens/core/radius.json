@@ -1,0 +1,12 @@
+{
+  "radius": {
+    "$type": "dimension",
+    "base": { "$value": "8px" },
+    "button": { "$value": "8px" },
+    "input": { "$value": "6px" },
+    "card": { "$value": "12px" },
+    "chip": { "$value": "16px" },
+    "sm": { "$value": "4px" },
+    "lg": { "$value": "12px" }
+  }
+}

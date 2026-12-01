@@ -1,0 +1,9 @@
+{
+  "elevation": {
+    "$type": "shadow",
+    "overlay": {
+      "$value": { "offsetX": "0px", "offsetY": "4px", "blur": "12px", "spread": "0px", "color": "#064dad26" },
+      "$description": "Menus, dropdown lists and popovers (Figma: Dropdown list). Added in code."
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "stepper": {
+    "$description": "Figma page \"Step Indicator\": not started, current, completed, hover.",
+    "circle-size": { "$type": "dimension", "$value": "32px" },
+    "gap": { "$type": "dimension", "$value": "{spacing.2}" },
+    "connector-width": { "$type": "dimension", "$value": "1px" },
+    "font-size": { "$type": "dimension", "$value": "{font-size.md}" },
+    "line-height": { "$type": "number", "$value": "{line-height.snug}" },
+    "font-weight": { "$type": "fontWeight", "$value": "{font-weight.regular}" },
+    "font-weight-active": { "$type": "fontWeight", "$value": "{font-weight.semibold}" },
+    "color": {
+      "$type": "color",
+      "active-bg": { "$value": "{palette.primary.light}" },
+      "active-text": { "$value": "{palette.static.white}" },
+      "completed-bg": { "$value": "{palette.primary.light}" },
+      "completed-icon": { "$value": "{palette.static.white}" },
+      "upcoming-border": { "$value": "{palette.neutral.gray-1}" },
+      "upcoming-text": { "$value": "{palette.neutral.gray-1}" },
+      "hover": { "$value": "{palette.primary.light}" },
+      "connector": { "$value": "{palette.neutral.gray-2}" },
+      "connector-completed": { "$value": "{palette.primary.light}" },
+      "label": { "$value": "{color.text.icon-primary}" },
+      "label-completed": { "$value": "{palette.primary.light}" },
+      "label-upcoming": { "$value": "{palette.neutral.gray-1}" }
+    }
+  }
+}

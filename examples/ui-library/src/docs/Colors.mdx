@@ -1,0 +1,49 @@
+import { Meta, ColorPalette, ColorItem } from '@storybook/addon-docs/blocks';
+import { vars } from '@ips/design-tokens';
+import { TokenTable } from './TokenTable';
+
+<Meta title="Foundations/Colors" />
+
+# צבעים
+
+כל הערכים כאן נלקחו מה-Variables בקובץ ה-Figma ‏Design-System. הם מתחלפים לפי ה-Theme שנבחר בסרגל הכלים.
+עדיף להשתמש בטוקנים הסמנטיים (`color.*`). את ה-`palette.*` משתמשים רק כשאין טוקן סמנטי מתאים.
+אין להשתמש בערכי hex ישירות — ESLint ו-stylelint חוסמים זאת.
+
+## סמנטי (collection: semantic)
+
+<ColorPalette>
+  <ColorItem title="Brand" subtitle="color.brand.*" colors={vars.color.brand} />
+  <ColorItem title="Surface" subtitle="color.surface.*" colors={vars.color.surface} />
+  <ColorItem title="Text" subtitle="color.text.*" colors={vars.color.text} />
+  <ColorItem title="Link" subtitle="color.link.*" colors={vars.color.link} />
+  <ColorItem title="Neutral" subtitle="color.neutral.*" colors={vars.color.neutral} />
+  <ColorItem title="Border" subtitle="color.border.*" colors={vars.color.border} />
+  <ColorItem title="Feedback" subtitle="color.feedback.*" colors={vars.color.feedback} />
+</ColorPalette>
+
+## פרימיטיבים (collection: primitives)
+
+<ColorPalette>
+  <ColorItem title="Primary" subtitle="palette.primary.*" colors={vars.palette.primary} />
+  <ColorItem title="Secondary" subtitle="palette.secondary.*" colors={vars.palette.secondary} />
+  <ColorItem title="Grey" subtitle="palette.grey.*" colors={vars.palette.grey} />
+  <ColorItem title="Neutral" subtitle="palette.neutral.*" colors={vars.palette.neutral} />
+  <ColorItem title="Feedback" subtitle="palette.feedback.*" colors={vars.palette.feedback} />
+  <ColorItem title="Status" subtitle="palette.status.*" colors={vars.palette.status} />
+  <ColorItem title="Action icon" subtitle="palette.action-icon.*" colors={vars.palette['action-icon']} />
+</ColorPalette>
+
+## גרפים (collection: charts)
+
+<ColorPalette>
+  <ColorItem title="Mono" subtitle="chart.mono.*" colors={vars.chart.mono} />
+  <ColorItem title="Categorical" subtitle="chart.categorical.*" colors={vars.chart.categorical} />
+</ColorPalette>
+
+## כל הטוקנים
+
+<TokenTable prefix="color." />
+<TokenTable prefix="theme." />
+<TokenTable prefix="palette." />
+<TokenTable prefix="chart." />

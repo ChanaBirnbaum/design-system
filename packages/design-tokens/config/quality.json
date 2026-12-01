@@ -1,0 +1,327 @@
+{
+  "$description": "Design-quality rules checked on every build, in both themes. contrast: WCAG 2.2 AA (4.5 = text, 3 = large text / UI boundaries, 1.4.11). darkSurface / darkText: in the dark theme a surface must actually be dark (relative luminance <= max) and text must be light (>= min). Known violations live in known-issues.json (ratchet: new violations fail, fixed ones must be removed).",
+  "contrast": [
+    {
+      "fg": "color-text-icon-primary",
+      "bg": "color-surface-surface",
+      "min": 4.5
+    },
+    {
+      "fg": "color-text-icon-primary",
+      "bg": "color-surface-background",
+      "min": 4.5
+    },
+    {
+      "fg": "color-text-secondary",
+      "bg": "color-surface-surface",
+      "min": 4.5
+    },
+    {
+      "fg": "color-text-secondary",
+      "bg": "color-surface-background",
+      "min": 4.5
+    },
+    {
+      "fg": "color-text-light",
+      "bg": "color-surface-surface",
+      "min": 4.5
+    },
+    {
+      "fg": "color-link-default",
+      "bg": "color-surface-surface",
+      "min": 4.5
+    },
+    {
+      "fg": "color-link-hover",
+      "bg": "color-surface-surface",
+      "min": 4.5
+    },
+    {
+      "fg": "color-link-inverted",
+      "bg": "color-brand-primary",
+      "min": 4.5
+    },
+    {
+      "fg": "color-feedback-text-icon-success",
+      "bg": "color-feedback-success-subtle",
+      "min": 4.5
+    },
+    {
+      "fg": "color-feedback-text-icon-warning",
+      "bg": "color-feedback-warning-subtle",
+      "min": 4.5
+    },
+    {
+      "fg": "color-feedback-text-icon-error",
+      "bg": "color-feedback-error-subtle",
+      "min": 4.5
+    },
+    {
+      "fg": "color-feedback-text-icon-info",
+      "bg": "color-feedback-info-subtle",
+      "min": 4.5
+    },
+    {
+      "fg": "color-feedback-text-icon-success",
+      "bg": "color-surface-surface",
+      "min": 4.5
+    },
+    {
+      "fg": "color-feedback-text-icon-warning",
+      "bg": "color-surface-surface",
+      "min": 4.5
+    },
+    {
+      "fg": "color-feedback-text-icon-error",
+      "bg": "color-surface-surface",
+      "min": 4.5
+    },
+    {
+      "fg": "color-feedback-text-icon-info",
+      "bg": "color-surface-surface",
+      "min": 4.5
+    },
+    {
+      "fg": "palette-neutral-white",
+      "bg": "color-feedback-success-solid",
+      "min": 4.5
+    },
+    {
+      "fg": "palette-neutral-white",
+      "bg": "color-feedback-warning-solid",
+      "min": 4.5
+    },
+    {
+      "fg": "palette-neutral-white",
+      "bg": "color-feedback-error-solid",
+      "min": 4.5
+    },
+    {
+      "fg": "palette-neutral-white",
+      "bg": "color-feedback-info-solid",
+      "min": 4.5
+    },
+    {
+      "fg": "color-brand-primary",
+      "bg": "color-surface-surface",
+      "min": 3
+    },
+    {
+      "fg": "color-border-brand-default",
+      "bg": "color-surface-surface",
+      "min": 3
+    },
+    {
+      "fg": "color-border-default",
+      "bg": "color-surface-surface",
+      "min": 3
+    },
+    {
+      "fg": "theme-text-primary",
+      "bg": "theme-background-default",
+      "min": 4.5
+    },
+    {
+      "fg": "theme-text-primary",
+      "bg": "theme-background-paper",
+      "min": 4.5
+    },
+    {
+      "fg": "theme-text-secondary",
+      "bg": "theme-background-paper",
+      "min": 4.5
+    },
+    {
+      "fg": "theme-primary-contrast-text",
+      "bg": "theme-primary-main",
+      "min": 4.5
+    },
+    {
+      "fg": "theme-secondary-contrast-text",
+      "bg": "theme-secondary-main",
+      "min": 4.5
+    },
+    {
+      "fg": "theme-error-main",
+      "bg": "theme-background-paper",
+      "min": 4.5
+    },
+    {
+      "fg": "chart-categorical-cat-1",
+      "bg": "color-surface-surface",
+      "min": 3
+    },
+    {
+      "fg": "chart-categorical-cat-2",
+      "bg": "color-surface-surface",
+      "min": 3
+    },
+    {
+      "fg": "chart-categorical-cat-3",
+      "bg": "color-surface-surface",
+      "min": 3
+    },
+    {
+      "fg": "chart-categorical-cat-4",
+      "bg": "color-surface-surface",
+      "min": 3
+    },
+    {
+      "fg": "chart-categorical-cat-5",
+      "bg": "color-surface-surface",
+      "min": 3
+    },
+    {
+      "fg": "chart-categorical-cat-6",
+      "bg": "color-surface-surface",
+      "min": 3
+    },
+    {
+      "fg": "chart-categorical-cat-7",
+      "bg": "color-surface-surface",
+      "min": 3
+    },
+    {
+      "fg": "chart-categorical-cat-8",
+      "bg": "color-surface-surface",
+      "min": 3
+    },
+    {
+      "fg": "button-primary-color",
+      "bg": "button-primary-bg",
+      "min": 4.5
+    },
+    {
+      "fg": "button-primary-color",
+      "bg": "button-primary-bg-hover",
+      "min": 4.5
+    },
+    {
+      "fg": "button-primary-color",
+      "bg": "button-danger-bg",
+      "min": 4.5
+    },
+    {
+      "fg": "button-secondary-color",
+      "bg": "color-surface-surface",
+      "min": 4.5
+    },
+    {
+      "fg": "button-text-color",
+      "bg": "color-surface-surface",
+      "min": 4.5
+    },
+    {
+      "fg": "field-color-text",
+      "bg": "field-color-bg",
+      "min": 4.5
+    },
+    {
+      "fg": "field-color-border",
+      "bg": "color-surface-surface",
+      "min": 3
+    },
+    {
+      "fg": "field-color-border-error",
+      "bg": "color-surface-surface",
+      "min": 3
+    },
+    {
+      "fg": "checkbox-color-border",
+      "bg": "color-surface-surface",
+      "min": 3
+    },
+    {
+      "fg": "switch-color-track",
+      "bg": "color-surface-surface",
+      "min": 3
+    },
+    {
+      "fg": "tabs-color-text",
+      "bg": "color-surface-surface",
+      "min": 4.5
+    },
+    {
+      "fg": "tabs-color-indicator",
+      "bg": "color-surface-surface",
+      "min": 3
+    },
+    {
+      "fg": "stepper-color-active-text",
+      "bg": "stepper-color-active-bg",
+      "min": 4.5
+    },
+    {
+      "fg": "stepper-color-label-upcoming",
+      "bg": "color-surface-surface",
+      "min": 4.5
+    },
+    {
+      "fg": "stepper-color-upcoming-border",
+      "bg": "color-surface-surface",
+      "min": 3
+    },
+    {
+      "fg": "table-color-text",
+      "bg": "table-color-header-bg",
+      "min": 4.5
+    },
+    {
+      "fg": "table-color-text",
+      "bg": "table-color-row-hover-bg",
+      "min": 4.5
+    },
+    {
+      "fg": "badge-success-text",
+      "bg": "badge-success-bg",
+      "min": 4.5
+    },
+    {
+      "fg": "badge-error-text",
+      "bg": "badge-error-bg",
+      "min": 4.5
+    },
+    {
+      "fg": "badge-warning-text",
+      "bg": "badge-warning-bg",
+      "min": 4.5
+    },
+    {
+      "fg": "badge-info-text",
+      "bg": "badge-info-bg",
+      "min": 4.5
+    },
+    {
+      "fg": "badge-neutral-text",
+      "bg": "badge-neutral-bg",
+      "min": 4.5
+    },
+    {
+      "fg": "readonly-color-label",
+      "bg": "color-surface-surface",
+      "min": 4.5
+    },
+    {
+      "fg": "upload-dropzone-color-hint",
+      "bg": "color-surface-surface",
+      "min": 4.5
+    }
+  ],
+  "darkSurface": {
+    "max": 0.2,
+    "tokens": [
+      "color-surface-background",
+      "color-surface-surface",
+      "theme-background-default",
+      "theme-background-paper"
+    ]
+  },
+  "darkText": {
+    "min": 0.4,
+    "tokens": [
+      "color-text-icon-primary",
+      "color-text-secondary",
+      "theme-text-primary"
+    ]
+  }
+}

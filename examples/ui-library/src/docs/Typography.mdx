@@ -1,0 +1,30 @@
+import { Meta, Typeset } from '@storybook/addon-docs/blocks';
+import { TokenTable } from './TokenTable';
+
+<Meta title="Foundations/Typography" />
+
+# טיפוגרפיה
+
+הגופן הוא Rubik (מה-Text Styles ב-Figma). `typography.*` נבנה מה-Variables ‏`styles/*`, ו-`text-style.*` מה-Text Styles.
+
+<Typeset
+  fontFamily="var(--ips-font-family-base)"
+  fontSizes={['var(--ips-font-size-sm)', 'var(--ips-font-size-base)', 'var(--ips-font-size-md)', 'var(--ips-font-size-xl)', 'var(--ips-font-size-2xl)', 'var(--ips-font-size-4xl)', 'var(--ips-font-size-6xl)']}
+  fontWeight={400}
+  sampleText="שלום עולם — Hello world 0123456789"
+/>
+
+## סגנונות (Variables: styles/*)
+
+<TokenTable prefix="typography." />
+
+## Text Styles
+
+<TokenTable prefix="text-style." />
+
+## סקאלות
+
+<TokenTable prefix="font-size." />
+<TokenTable prefix="font-weight." />
+<TokenTable prefix="line-height." />
+<TokenTable prefix="letter-spacing." />

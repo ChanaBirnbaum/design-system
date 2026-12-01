@@ -1,0 +1,13 @@
+# Azure Repos has no native CODEOWNERS support. This file is the source of truth and is applied as
+# "Automatically included reviewers" branch policies on main by scripts/sync-codeowners.mjs.
+# Format: <path glob> <group> [<group> ...]   — every listed group must approve (AND).
+
+/packages/design-tokens/tokens/*          [IPS]\Design System Designers  [IPS]\Design System Developers
+/packages/design-tokens/build/*           [IPS]\Design System Developers
+/packages/design-tokens/scripts/*         [IPS]\Design System Developers
+/packages/design-tokens/config/*          [IPS]\Design System Designers  [IPS]\Design System Developers
+/packages/eslint-plugin/*                 [IPS]\Design System Developers
+/packages/stylelint-config/*              [IPS]\Design System Developers
+/azure-pipelines/*                        [IPS]\Design System Developers  [IPS]\DevOps
+/.azuredevops/*                           [IPS]\Design System Leads
+/.changeset/config.json                   [IPS]\Design System Leads

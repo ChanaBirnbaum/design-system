@@ -1,0 +1,30 @@
+/*
+ * Tailwind v4 + IPS design tokens.
+ * The tokens' theme.css replaces Tailwind's palette, radii and type scale with the IPS ones
+ * and loads tokens.css (the --ips-* variables, light + [data-theme="dark"]).
+ */
+@import "tailwindcss";
+@import "@ips/design-tokens/tailwind/theme.css";
+
+/* Small, reusable pieces: still only tokens. Component tokens (button.*, field.*) are plain CSS
+   variables, so they work as arbitrary values: h-(--ips-button-medium-height), bg-(color:--ips-button-primary-bg). */
+@utility btn {
+    @apply inline-flex items-center justify-center gap-2 text-button
+      h-(--ips-button-medium-height) px-(--ips-button-medium-padding-x) rounded-(--ips-button-radius)
+      disabled:cursor-not-allowed;
+}
+@utility btn-primary {
+    @apply btn bg-(color:--ips-button-primary-bg) text-(color:--ips-button-primary-color)
+      hover:bg-(color:--ips-button-primary-bg-hover) active:bg-(color:--ips-button-primary-bg-pressed)
+      disabled:bg-(color:--ips-button-primary-bg-disabled);
+}
+@utility btn-secondary {
+    @apply btn border border-(color:--ips-button-secondary-border) text-(color:--ips-button-secondary-color)
+      hover:border-(color:--ips-button-secondary-border-hover) hover:text-(color:--ips-button-secondary-color-hover);
+}
+@utility field {
+    @apply w-full h-(--ips-field-height) px-(--ips-field-padding-x) rounded-(--ips-field-radius)
+      border border-(color:--ips-field-color-border) bg-(color:--ips-field-color-bg) text-(color:--ips-field-color-text) text-body-lg
+      hover:border-(color:--ips-field-color-border-hover)
+      focus:outline-none focus:border-(color:--ips-field-color-border-focus) focus:shadow-[inset_0_0_0_5px_var(--ips-field-color-focus-ring)];
+}

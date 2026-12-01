@@ -1,0 +1,103 @@
+{
+  "name": "@ips/design-tokens",
+  "version": "1.0.0",
+  "description": "IPS design tokens: single source of truth for colors, typography, spacing and every static design value.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "bin": {
+    "ips-tokens-codemod": "./scripts/codemod-rename.mjs"
+  },
+  "files": [
+    "dist",
+    "src",
+    "scripts/codemod-rename.mjs",
+    "tokens",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "main": "./dist/js/index.cjs",
+  "module": "./dist/js/index.js",
+  "types": "./dist/js/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/js/index.d.ts",
+      "import": "./dist/js/index.js",
+      "require": "./dist/js/index.cjs"
+    },
+    "./values": {
+      "types": "./dist/js/values.d.ts",
+      "import": "./dist/js/values.js",
+      "require": "./dist/js/values.cjs"
+    },
+    "./mui": {
+      "types": "./dist/mui/index.d.ts",
+      "import": "./dist/mui/index.js",
+      "require": "./dist/mui/index.cjs"
+    },
+    "./runtime": {
+      "types": "./src/runtime.d.ts",
+      "default": "./src/runtime.js"
+    },
+    "./tailwind/preset": {
+      "types": "./dist/tailwind/preset.d.ts",
+      "import": "./dist/tailwind/preset.js",
+      "require": "./dist/tailwind/preset.cjs"
+    },
+    "./tailwind/theme.css": "./dist/tailwind/theme.css",
+    "./css/tokens.css": "./dist/css/tokens.css",
+    "./css/tokens.auto.css": "./dist/css/tokens.auto.css",
+    "./css/light.css": "./dist/css/light.css",
+    "./css/dark.css": "./dist/css/dark.css",
+    "./scss": {
+      "sass": "./dist/scss/_index.scss",
+      "default": "./dist/scss/_index.scss"
+    },
+    "./scss/*": "./dist/scss/*",
+    "./json/*": "./dist/json/*",
+    "./package.json": "./package.json"
+  },
+  "typesVersions": {
+    "*": {
+      "values": [
+        "dist/js/values.d.ts"
+      ],
+      "mui": [
+        "dist/mui/index.d.ts"
+      ],
+      "runtime": [
+        "src/runtime.d.ts"
+      ],
+      "tailwind/preset": [
+        "dist/tailwind/preset.d.ts"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node build/build.mjs",
+    "test": "vitest run",
+    "lint": "node scripts/validate-tokens.mjs",
+    "tokens": "node scripts/tokens.mjs",
+    "quality": "node scripts/check-quality.mjs",
+    "diff": "node scripts/diff-tokens.mjs",
+    "codemod": "node scripts/codemod-rename.mjs",
+    "tokens:watch": "node build/watch.mjs"
+  },
+  "devDependencies": {
+    "@emotion/react": "11.14.0",
+    "@emotion/styled": "11.14.1",
+    "@mui/material": "7.3.11",
+    "@tokens-studio/sd-transforms": "2.0.3",
+    "culori": "4.0.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "sass": "1.108.2",
+    "style-dictionary": "5.8.0",
+    "tailwindcss": "4.3.5",
+    "@tailwindcss/node": "4.3.5",
+    "typescript": "6.0.3",
+    "vitest": "4.1.12"
+  }
+}

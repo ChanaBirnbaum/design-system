@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="he" dir="rtl" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>שירות לדוגמה — CSS + IPS tokens</title>
+    <!-- Without a bundler: <link rel="stylesheet" href="node_modules/@ips/design-tokens/dist/css/tokens.css"> -->
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <h1 class="topbar__title">שירות לדוגמה · CSS</h1>
+      <button id="theme" class="btn btn--secondary">מצב כהה</button>
+    </header>
+
+    <main class="page">
+      <section class="card card--raised">
+        <h2 class="card__title">בקשה חדשה</h2>
+        <p class="card__subtitle">כל הערכים בדף מגיעים מ-@ips/design-tokens.</p>
+
+        <form class="form">
+          <label class="form__item">
+            <span class="form__label">שם מלא</span>
+            <input class="field" placeholder="הקלד שם" value="כהן ישראל" />
+          </label>
+          <label class="form__item">
+            <span class="form__label">תעודת זהות</span>
+            <input class="field" inputmode="numeric" value="305632689" />
+          </label>
+          <label class="form__item form__item--wide">
+            <span class="form__label">הערות</span>
+            <input class="field" placeholder="אופציונלי" />
+            <span class="form__help">עד 200 תווים</span>
+          </label>
+          <div class="form__actions">
+            <button type="button" class="btn btn--primary">שליחה</button>
+            <button type="button" class="btn btn--secondary">שמירת טיוטה</button>
+            <button type="button" class="btn btn--primary" disabled>מושבת</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2 class="card__title">סטטוס בקשות</h2>
+        <div class="badges">
+          <span class="badge badge--active">פעיל</span>
+          <span class="badge badge--pending">ממתין</span>
+          <span class="badge badge--draft">טיוטה</span>
+          <span class="badge badge--new">חדש</span>
+        </div>
+        <p class="alert alert--success">הבקשה נשלחה בהצלחה.</p>
+        <p class="alert alert--error">חסר מספר טלפון.</p>
+      </section>
+
+      <section class="card">
+        <h2 class="card__title">גרף (chart.*)</h2>
+        <div class="chart">
+          <div class="chart__bar"></div>
+          <div class="chart__bar"></div>
+          <div class="chart__bar"></div>
+          <div class="chart__bar"></div>
+          <div class="chart__bar"></div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

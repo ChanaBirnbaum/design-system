@@ -1,0 +1,16 @@
+{
+  "radio": {
+    "$description": "Figma page \"Radio Button\".",
+    "size": { "$type": "dimension", "$value": "24px" },
+    "ring": { "$type": "dimension", "$value": "20px" },
+    "dot": { "$type": "dimension", "$value": "10px" },
+    "border-width": { "$type": "dimension", "$value": "1px" },
+    "border-width-checked": { "$type": "dimension", "$value": "2px" },
+    "color": {
+      "$type": "color",
+      "ring": { "$value": "{palette.primary.light}" },
+      "dot": { "$value": "{palette.primary.light}" },
+      "disabled": { "$value": "{palette.grey.300}" }
+    }
+  }
+}

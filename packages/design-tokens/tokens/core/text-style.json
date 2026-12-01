@@ -1,0 +1,47 @@
+{
+  "text-style": {
+    "$type": "typography",
+    "h32-bold": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": 700, "fontSize": "32px", "lineHeight": 1.25, "letterSpacing": "0px" }
+    },
+    "h32-regular": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": 400, "fontSize": "32px", "lineHeight": 1.25, "letterSpacing": "0px" }
+    },
+    "h24-bold": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": 700, "fontSize": "24px", "lineHeight": 1.25, "letterSpacing": "0px" }
+    },
+    "h24-regular": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": 400, "fontSize": "24px", "lineHeight": 1.25, "letterSpacing": "0px" }
+    },
+    "h20-bold": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": 700, "fontSize": "20px", "lineHeight": 1.25, "letterSpacing": "0px" }
+    },
+    "h20-medium": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": 500, "fontSize": "20px", "lineHeight": 1.25, "letterSpacing": "0px" }
+    },
+    "h20-regular": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": 400, "fontSize": "20px", "lineHeight": 1.25, "letterSpacing": "0px" }
+    },
+    "h16-bold": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": 700, "fontSize": "16px", "lineHeight": 1.5, "letterSpacing": "0px" }
+    },
+    "b16-medium": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": 500, "fontSize": "16px", "lineHeight": 1.5, "letterSpacing": "0px" }
+    },
+    "b16-regular": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": 400, "fontSize": "16px", "lineHeight": 1.5, "letterSpacing": "0px" }
+    },
+    "b14-medium": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": 500, "fontSize": "14px", "lineHeight": 1, "letterSpacing": "0px" }
+    },
+    "b14-regular": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": 400, "fontSize": "14px", "lineHeight": 1.25, "letterSpacing": "0px" }
+    },
+    "b12-medium": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": 500, "fontSize": "12px", "lineHeight": 1.25, "letterSpacing": "0px" }
+    },
+    "b12-regular": {
+      "$value": { "fontFamily": "{font-family.base}", "fontWeight": 400, "fontSize": "12px", "lineHeight": 1.25, "letterSpacing": "0px" }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+# PR validation for every PR into main.
+# Azure Repos ignores YAML `pr:` triggers: register this pipeline as a "Build validation"
+# branch policy on main (Project settings → Repositories → Policies → main).
+# Storybook and visual regression of the Ips* controls run in the ui-library repo, not here.
+trigger: none
+
+# Azure DevOps Services: Microsoft-hosted image. Azure DevOps Server / closed network:
+# replace with your self-hosted pool, e.g.
+#   pool:
+#     name: Default
+pool:
+  vmImage: ubuntu-24.04
+
+steps:
+  - template: templates/setup.yml
+
+  - script: npm run lint --workspace=@ips/design-tokens
+    displayName: Validate token source (naming, layers, mode parity, aliases)
+
+  - script: npm run build
+    displayName: Build all packages
+
+  - script: npm test
+    displayName: Tests (outputs, WCAG contrast, types, MUI/Tailwind/SCSS, lint rules)
+
+  - script: npm run quality
+    displayName: Contrast / dark-surface quality check (ratchet vs. known issues)
+
+  - script: npm run diff -- --report $(Build.ArtifactStagingDirectory)/tokens-diff.md
+    displayName: Semver check of token changes vs. published version
+
+  - script: |
+      node scripts/azdo.mjs comment --pr $(System.PullRequest.PullRequestId) \
+        --body-file "$(Build.ArtifactStagingDirectory)/tokens-diff.md"
+    displayName: Comment token diff on the PR
+    env:
+      SYSTEM_ACCESSTOKEN: $(System.AccessToken)
+
+  - publish: $(Build.ArtifactStagingDirectory)
+    artifact: reports
+    condition: always()

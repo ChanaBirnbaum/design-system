@@ -1,0 +1,10 @@
+{
+  "menu": {
+    "$description": "Figma page \"Dropdown\": the open list under a field (Select, Autocomplete, Menu).",
+    "radius": { "$type": "dimension", "$value": "{radius.base}" },
+    "shadow": { "$type": "shadow", "$value": "{elevation.overlay}" },
+    "item-min-height": { "$type": "dimension", "$value": "48px" },
+    "bg": { "$type": "color", "$value": "{color.surface.surface}" },
+    "divider": { "$type": "color", "$value": "{color.border.divider-default}" }
+  }
+}

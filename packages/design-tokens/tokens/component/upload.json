@@ -1,0 +1,35 @@
+{
+  "upload": {
+    "$description": "Figma page \"Files Upload\": upload area and added-file rows.",
+    "dropzone": {
+      "border-width": { "$type": "dimension", "$value": "1px" },
+      "border-width-hover": { "$type": "dimension", "$value": "1.5px" },
+      "radius": { "$type": "dimension", "$value": "{radius.base}" },
+      "padding-y": { "$type": "dimension", "$value": "{spacing.8}" },
+      "padding-x": { "$type": "dimension", "$value": "{spacing.2}" },
+      "gap": { "$type": "dimension", "$value": "{spacing.4}" },
+      "color": {
+        "$type": "color",
+        "border": { "$value": "{palette.neutral.gray-1}" },
+        "bg": { "$value": "{color.surface.surface}" },
+        "title": { "$value": "{color.text.icon-primary}" },
+        "hint": { "$value": "{palette.neutral.gray-1}" }
+      }
+    },
+    "file": {
+      "height": { "$type": "dimension", "$value": "40px" },
+      "radius": { "$type": "dimension", "$value": "{radius.sm}" },
+      "padding-y": { "$type": "dimension", "$value": "{spacing.2}" },
+      "padding-x": { "$type": "dimension", "$value": "{spacing.4}" },
+      "gap": { "$type": "dimension", "$value": "{spacing.2}" },
+      "border-width": { "$type": "dimension", "$value": "1px" },
+      "color": {
+        "$type": "color",
+        "border": { "$value": "{palette.neutral.gray-1}" },
+        "failed-bg": { "$value": "{color.feedback.error-subtle}" },
+        "failed": { "$value": "{color.feedback.text-icon-error}" },
+        "uploaded": { "$value": "{color.feedback.text-icon-success}" }
+      }
+    }
+  }
+}

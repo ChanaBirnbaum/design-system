@@ -1,0 +1,106 @@
+{
+  "palette": {
+    "$type": "color",
+    "primary": {
+      "dark": { "$value": { "light": "#00033d", "dark": "#4d9cff" } },
+      "light": { "$value": "#006aff" },
+      "orenge": { "$value": "#ff6232" }
+    },
+    "secondary": {
+      "25": { "$value": { "light": "#f7fafc", "dark": "#0a1422" } },
+      "50": { "$value": { "light": "#f0f6fd", "dark": "#101f33" } },
+      "60": { "$value": "#e6f4ff" },
+      "75": { "$value": { "light": "#e0edfb", "dark": "#172c49" } },
+      "100": { "$value": { "light": "#cce0f7", "dark": "#1e3a5f" } }
+    },
+    "grey": {
+      "50": { "$value": { "light": "#f7fafc", "dark": "#1a202c" } },
+      "100": { "$value": { "light": "#edf2f7", "dark": "#2d3748" } },
+      "200": { "$value": { "light": "#e2e8f0", "dark": "#374151" } },
+      "300": { "$value": { "light": "#cbd5e0", "dark": "#4a5568" } },
+      "400": { "$value": { "light": "#a0aec0", "dark": "#718096" } },
+      "500": { "$value": { "light": "#718096", "dark": "#a0aec0" } },
+      "600": { "$value": { "light": "#4a5568", "dark": "#cbd5e0" } },
+      "700": { "$value": { "light": "#2d3748", "dark": "#e2e8f0" } },
+      "800": { "$value": { "light": "#1a202c", "dark": "#edf2f7" } },
+      "900": { "$value": { "light": "#171923", "dark": "#f7fafc" } }
+    },
+    "neutral": {
+      "blue-gray-50": { "$value": { "light": "#f5f7fa", "dark": "#0f1623" } },
+      "white": { "$value": { "light": "#ffffff", "dark": "#1a202c" } },
+      "gray-1": { "$value": "#8e929f" },
+      "gray-2": { "$value": "#c5cbdd" },
+      "gray-3": { "$value": "#f5f5f5" },
+      "background": { "$value": "#fbfbfb" }
+    },
+    "feedback": {
+      "green-base": { "$value": { "light": "#1b7b3a", "dark": "#34d399" } },
+      "green-border": { "$value": { "light": "#a3d9b1", "dark": "#2f6b43" } },
+      "green-subtle": { "$value": { "light": "#e6f4ea", "dark": "#0f2e1a" } },
+      "green-hover": { "$value": { "light": "#166b32", "dark": "#2bc08a" } },
+      "green-active": { "$value": { "light": "#115427", "dark": "#22a876" } },
+      "green-emphasis": { "$value": { "light": "#0b3d1c", "dark": "#7decc0" } },
+      "amber-base": { "$value": { "light": "#8a6100", "dark": "#fbbf24" } },
+      "amber-border": { "$value": { "light": "#e8c77a", "dark": "#6b5418" } },
+      "amber-subtle": { "$value": { "light": "#fdf3e0", "dark": "#332708" } },
+      "amber-hover": { "$value": { "light": "#765200", "dark": "#e8ae16" } },
+      "amber-active": { "$value": { "light": "#5e4200", "dark": "#d49e0e" } },
+      "amber-emphasis": { "$value": { "light": "#4a3300", "dark": "#fcd98a" } },
+      "red-base": { "$value": { "light": "#c8102e", "dark": "#f87171" } },
+      "red-border": { "$value": { "light": "#f0a9b3", "dark": "#7a2530" } },
+      "red-subtle": { "$value": { "light": "#fce8ea", "dark": "#3a1116" } },
+      "red-hover": { "$value": { "light": "#a50d26", "dark": "#e8595e" } },
+      "red-active": { "$value": { "light": "#82091e", "dark": "#d43f4a" } },
+      "red-emphasis": { "$value": { "light": "#5e0716", "dark": "#fba9ad" } },
+      "blue-base": { "$value": { "light": "#0b5cab", "dark": "#29b6f6" } },
+      "blue-border": { "$value": { "light": "#9dc3e8", "dark": "#1e4e7a" } },
+      "blue-subtle": { "$value": { "light": "#e7f0fa", "dark": "#0a1f33" } },
+      "blue-hover": { "$value": { "light": "#094e92", "dark": "#1f9fe0" } },
+      "blue-active": { "$value": { "light": "#073d73", "dark": "#0f86c7" } },
+      "blue-emphasis": { "$value": { "light": "#052b52", "dark": "#8ad0f5" } }
+    },
+    "status": {
+      "pending-base": { "$value": { "light": "#b45309", "dark": "#fbbf24" } },
+      "pending-subtle": { "$value": { "light": "#fef3e2", "dark": "#3d2e08" } },
+      "draft-base": { "$value": { "light": "#64748b", "dark": "#94a3b8" } },
+      "draft-subtle": { "$value": { "light": "#f1f5f9", "dark": "#1e293b" } },
+      "archived-base": { "$value": { "light": "#6b7280", "dark": "#9ca3af" } },
+      "archived-subtle": { "$value": { "light": "#f3f4f6", "dark": "#1f2937" } },
+      "new-base": { "$value": { "light": "#7c3aed", "dark": "#a78bfa" } },
+      "new-subtle": { "$value": { "light": "#f3ebfd", "dark": "#2a1a47" } },
+      "active-base": { "$value": { "light": "#1b7b3a", "dark": "#34d399" } },
+      "active-subtle": { "$value": { "light": "#e6f4ea", "dark": "#0f2e1a" } },
+      "inactive-base": { "$value": { "light": "#9ca3af", "dark": "#6b7280" } },
+      "inactive-subtle": { "$value": { "light": "#f9fafb", "dark": "#111827" } }
+    },
+    "action-icon": {
+      "filter": { "$value": { "light": "#2b7fff", "dark": "#5ba0ff" } },
+      "edit": { "$value": { "light": "#0ba5c7", "dark": "#3dd0ec" } },
+      "delete": { "$value": { "light": "#c8102e", "dark": "#f87171" } },
+      "share": { "$value": { "light": "#16a98c", "dark": "#3dd6b5" } },
+      "export": { "$value": { "light": "#7c3aed", "dark": "#a78bfa" } },
+      "add": { "$value": { "light": "#1b7b3a", "dark": "#34d399" } },
+      "favorite": { "$value": { "light": "#f59e0b", "dark": "#fbbf24" } },
+      "info": { "$value": { "light": "#0b5cab", "dark": "#29b6f6" } },
+      "default": { "$value": { "light": "#64748b", "dark": "#94a3b8" } }
+    },
+    "gray": {
+      "200": {
+        "$value": { "light": "#e2e8f0", "dark": "#2d3748" },
+        "$description": "Came from another Figma library (gray/gray-200); kept because semantic tokens use it."
+      },
+      "400": {
+        "$value": { "light": "#a0aec0", "dark": "#718096" },
+        "$description": "Came from another Figma library (gray/gray-400); kept because semantic tokens use it."
+      },
+      "700": {
+        "$value": { "light": "#4a5568", "dark": "#cbd5e0" },
+        "$description": "Came from another Figma library (gray/gray-700); kept because semantic tokens use it."
+      }
+    },
+    "static": {
+      "$description": "Mode-invariant colours, for text and icons on solid brand or feedback fills (palette.neutral.white turns dark in dark mode). Added in code, not in Figma.",
+      "white": { "$value": "#ffffff" }
+    }
+  }
+}
